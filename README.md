@@ -17,30 +17,4 @@
   <p>
     <img src="http://mazassumnida.wtf/api/generate_badge?boj=lsnan421"/>
   </p>
-
-  <!-- 레포지토리 섹션 -->
-  <details>
-    <summary><h1>길라잡이</h1></summary>
-    <details>
-      <summary><h3><b>Unity</b></h3></summary>
-      <p></p>
-      <p>3인칭 슈터 게임을 제작중에 있습니다. 추후 공유드리도록 하겠습니다.</p>
-      <p>2022년 전국기능경기대회 참가작을 리마스터한 작품입니다. 자세한 내용은 <a href="https://github.com/leeinhwan0421/Twin-Traverse">여기</a>에서 확인하세요.</p>
-      <p>처음 진행한 FPS 프로젝트입니다. 자세한 내용은 <a href="https://github.com/leeinhwan0421/Lowpoly_BattleField">여기</a>에서 확인하세요.</p>
-      <p>팀 프로젝트로 진행한 2D 플랫포머 게임입니다. 자세한 내용은 <a href="https://github.com/leeinhwan0421/samchuk_adventure">여기</a>에서 확인하세요.</p>
-      <p>2022년 전국기능경기대회 은상 수상작입니다. 자세한 내용은 <a href="https://github.com/leeinhwan0421/samchuk_double_dance">여기</a>에서 확인하세요.</p>
-      <p>2022년 경기도기능경기대회 금상 수상작입니다. 자세한 내용은 <a href="https://github.com/leeinhwan0421/Corona_Striker">여기</a>에서 확인하세요.</p>
-    </details>
-    <details>
-      <summary><h3><b>DirectX</b></h3></summary>
-      <p></p>
-      <p>2021 경기도기능경기대회 동상 수상작입니다. 자세한 내용은 <a href="https://github.com/leeinhwan0421/VIRUS_STRIKER">여기</a>에서 확인하세요.</p>
-      <p>DirectX 9을 활용한 2D 개발 프레임 워크입니다. 자세한 내용은 <a href="https://github.com/leeinhwan0421/DirectX9-2D-Framework">여기</a>에서 확인하세요.</p>
-    </details>
-    <details>
-      <summary><h3><b>Algorithm</b></h3></summary>
-      <p></p>
-      <p>학습 내용을 노션을 통해 정리하고 있습니다. <a href="https://leeinhwan.notion.site/">Notion</a> <a href="https://github.com/leeinhwan0421/CSharp_Study">Repository</a></p>
-    </details>
-  </details>
 </div>
