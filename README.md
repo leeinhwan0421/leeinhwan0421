@@ -1,20 +1,26 @@
 <div align="center">
-  
-# **leeinhwan0421**
 
-### ⚙️ Tech Stack ⚙️
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+### 🛠 TECH STACK 🛠
+<code><img height="35" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"></code>
+<code><img height="35" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"></code>
+<code><img height="35" src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"></code>
 
 <br>
-
-### 📊 BaekJoon 📊
-![Baekjoon](http://mazassumnida.wtf/api/generate_badge?boj=lsnan421)
-
 <br>
 
-### 📂 Portfolio 📂
-[![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://leeinhwan-portfolio.notion.site/)
+<table>
+	<tr align="center">
+		<td width="800">
+			<br>
+			<h3>✨ VISIT MY PORTFOLIO ✨</h3>
+			<p>Click below to view my portfolio</p>
+			<a href="https://leeinhwan0421.github.io/">
+				<img src="https://img.shields.io/badge/ENTER_HERE-FF4B4B?style=for-the-badge&logo=rocket&logoColor=white" height="40">
+			</a>
+			<br>
+			<br>
+		</td>
+	</tr>
+</table>
 
 </div>
