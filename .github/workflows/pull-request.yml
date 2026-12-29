@@ -1,0 +1,36 @@
+name: Pull request checks
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pull-request-checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Tests and production build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check profile markup and links
+        run: |
+          node <<'NODE'
+          const assert = require('node:assert/strict');
+          const html = require('node:fs').readFileSync('README.md', 'utf8');
+          assert.ok(html.trim().length);
+          assert.doesNotMatch(html, /^(<{7}|={7}|>{7}) /m);
+          const links = [...html.matchAll(/(?:href|src)="([^"]*)"/gi)];
+          assert.ok(links.length);
+          for (const [, link] of links) {
+            assert.ok(link.trim());
+            new URL(link, 'https://github.com/');
+          }
+          NODE
